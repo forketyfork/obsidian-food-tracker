@@ -14,6 +14,10 @@ updates:
       # reject the TypeScript 7 native compiler. Track typescript-eslint#10940.
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
+      # stylelint-config-obsidianmd (peer: stylelint ^17) extends stylelint-config-standard 40,
+      # which sets a rule that stylelint 18 removed ("Unknown rule" error).
+      - dependency-name: "stylelint"
+        update-types: ["version-update:semver-major"]
     groups:
       all-dependencies:
         patterns:
