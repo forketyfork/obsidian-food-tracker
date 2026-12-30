@@ -19,7 +19,10 @@ overrides:
   "test-exclude@7": "^8.0.0"
   # glob 13 has ignore-pattern advisories fixed in 14.0.6; jest and test-exclude pin glob 13.
   "glob@13": "14.0.6"
-  # glob 13 and the eslint plugin chain pin minimatch 9/10; 11.0.10 is the first release fixing all advisories.
-  "minimatch@9": "11.0.10"
-  "minimatch@10": "11.0.10"
-  "minimatch@11": "11.0.10"
+  # glob 13 and the eslint plugin chain pin minimatch 9/10; 11.0.25 is the first release fixing all advisories.
+  "minimatch@9": "11.0.25"
+  "minimatch@10": "11.0.25"
+  "minimatch@11": "11.0.25"
+  # jsdom 26 pins parse5 7, which has no patched release.
+  "parse5@7": "^8.1.1"
+  "semver@7": ">=7.8.6 <8"
